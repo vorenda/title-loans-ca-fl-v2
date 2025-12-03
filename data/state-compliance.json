@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "serviceNiche": "Title Loans",
+    "lastUpdated": "2025-12-03",
+    "dataSource": "PostgreSQL Cache (cities_db)",
+    "statesResearched": 2
+  },
+  "states": {
+    "CA": {
+      "stateCode": "CA",
+      "stateName": "California",
+      "serviceNiche": "Title Loans",
+      "lastUpdated": "2025-12-02",
+      "lastVerified": "2025-12-02",
+      "researchSources": [
+        "California Department of Financial Protection and Innovation (DFPI)",
+        "California Financial Code Division 9 (Sections 22000-22780)",
+        "California Finance Code Section 22303, 22304, 22304.5",
+        "California Finance Code Section 22307.5 (Prepayment)",
+        "CarsDirect California Title Loan Analysis 2024"
+      ],
+      "legalStatus": {
+        "isLegal": true,
+        "loanTypeAllowed": "Title Loans (Regulated)",
+        "restrictions": "Subject to California Financing Law; APR capped at 30%; Minimum loan $2,500",
+        "notes": "California allows title loans but with strict consumer protections under California Finance Code Division 9"
+      },
+      "regulations": {
+        "maxLoanAmount": "Up to vehicle fair market value",
+        "minLoanAmount": "$2,500",
+        "maxAPR": "30% per annum",
+        "maxLoanTerm": "Typically 24-44 months",
+        "minLoanTerm": "Not specified",
+        "allowsRollover": false,
+        "rolloverLimit": "N/A - Rollovers not allowed",
+        "coolingOffPeriod": "None required",
+        "paymentPlanRequired": false,
+        "databaseRequired": false,
+        "interestCalculation": "Based on loan principal amount and vehicle value"
+      },
+      "fees": {
+        "maxOriginationFee": "$75 for loans over $2,500",
+        "maxLatePaymentFee": "Not specified in statute",
+        "maxNSFFee": "Not specified in statute",
+        "prepaymentPenalty": "None allowed per Section 22307.5",
+        "otherFees": "Repossession fees: Actual fees up to $500 for licensed repossession agencies"
+      },
+      "licensing": {
+        "required": true,
+        "licenseType": "California Financing Law License (CFL)",
+        "regulatoryBody": "Department of Financial Protection and Innovation (DFPI)",
+        "regulatoryUrl": "https://dfpi.ca.gov",
+        "contactPhone": "(866) 275-2677",
+        "verificationUrl": "https://dfpi.ca.gov/verify-a-license/"
+      },
+      "consumerProtections": {
+        "rightToRescind": {
+          "available": false,
+          "period": "N/A",
+          "notes": "No state-mandated rescission period for title loans"
+        },
+        "requiredDisclosures": [
+          "Total loan cost in dollars and APR",
+          "Payment schedule with all fees",
+          "Consequences of default and repossession",
+          "DFPI license number and contact information",
+          "Right to prepay without penalty"
+        ],
+        "prohibitedPractices": [
+          "Charging more than 30% APR",
+          "Prepayment penalties",
+          "Loans under $2,500 as title loans",
+          "Unlicensed lending operations"
+        ],
+        "collectionRules": {
+          "canRepossess": true,
+          "repossessionNotice": "Written notice required before repossession",
+          "deficiencyBalance": "Per loan agreement",
+          "gracePeriod": "Per loan agreement terms",
+          "maxRepossessionFee": "$500 to licensed agencies"
+        }
+      },
+      "recentChanges": [],
+      "cityPageContent": {
+        "headline": "Understanding Title Loan Laws in California",
+        "intro": "Residents of {{city}} benefit from California's strong consumer protection laws enforced by the Department of Financial Protection and Innovation (DFPI).",
+        "keyPoints": [
+          "California caps title loan interest at 30% APR",
+          "Minimum loan amount is $2,500",
+          "All lenders must be licensed by DFPI",
+          "No prepayment penalties allowed",
+          "Lenders must provide clear disclosure of all costs",
+          "Verify lender license at dfpi.ca.gov before signing"
+        ],
+        "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the California DFPI at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date information before making any financial decisions."
+      }
+    },
+    "FL": {
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "serviceNiche": "Title Loans",
+      "lastUpdated": "2025-12-02",
+      "lastVerified": "2025-12-02",
+      "researchSources": [
+        "Florida Statutes Chapter 537 - Title Loan Act",
+        "Florida Statutes Chapter 516 - Consumer Finance",
+        "Florida Office of Financial Regulation",
+        "Florida Attorney General Consumer Protection",
+        "Consumer Federation of America"
+      ],
+      "legalStatus": {
+        "isLegal": true,
+        "loanTypeAllowed": "Title Loans (Regulated under Ch. 537 and Ch. 516)",
+        "restrictions": "Must be licensed by Florida Office of Financial Regulation; Subject to strict interest rate caps and consumer protection requirements",
+        "notes": "Florida has two regulatory frameworks: Chapter 537 (Title Loan Act) provides stronger consumer protections. Chapter 516 (Consumer Finance) applies to larger loans."
+      },
+      "regulations": {
+        "maxLoanAmount": "Up to $25,000 under Ch. 516",
+        "minLoanAmount": "Not specified",
+        "maxAPR": "30% per annum on first $2,000; 24% per annum on $2,000-$3,000; 18% per annum over $3,000",
+        "maxLoanTerm": "30 days (extendable by mutual consent)",
+        "minLoanTerm": "Not specified",
+        "allowsRollover": true,
+        "rolloverLimit": "No limit but interest cannot exceed original rate",
+        "coolingOffPeriod": "None required",
+        "paymentPlanRequired": false,
+        "databaseRequired": false,
+        "interestCalculation": "Simple interest only",
+        "capitalizedInterest": false
+      },
+      "fees": {
+        "maxOriginationFee": "$25 for credit investigation",
+        "maxLatePaymentFee": "$15 monthly/$7.50 semimonthly after 10 days",
+        "maxNSFFee": "Greater of $20 or actual charge",
+        "maxPrepaymentPenalty": "None",
+        "otherFees": "Repossession and storage fees may apply"
+      },
+      "licensing": {
+        "required": true,
+        "licenseType": "Title Loan Lender License (Ch. 537) or Consumer Finance License (Ch. 516)",
+        "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+        "regulatoryUrl": "https://www.flofr.gov",
+        "contactPhone": "(850) 487-9687",
+        "verificationUrl": "https://www.flofr.gov"
+      },
+      "consumerProtections": {
+        "rightToRescind": {
+          "available": false,
+          "period": "N/A",
+          "notes": "No state-mandated rescission period"
+        },
+        "requiredDisclosures": [
+          "Written loan agreement required",
+          "Total loan cost in dollars and APR",
+          "Payment schedule with all fees",
+          "Consequences of default and repossession",
+          "OFR license information"
+        ],
+        "prohibitedPractices": [
+          "Charging interest above statutory caps",
+          "Capitalized interest",
+          "Unlicensed lending operations",
+          "Prepayment penalties"
+        ],
+        "collectionRules": {
+          "canRepossess": true,
+          "repossessionNotice": "Required under Ch. 537",
+          "deficiencyBalance": "May apply per loan terms",
+          "gracePeriod": "Per loan agreement",
+          "saleNotice": "10 days advance written notice",
+          "surplusReturn": "Within 30 days after sale",
+          "rightToReclaim": "Yes, before sale by paying balance plus costs",
+          "personalPropertyReturn": "45 days storage required"
+        }
+      },
+      "recentChanges": [],
+      "cityPageContent": {
+        "headline": "Understanding Title Loan Laws in Florida",
+        "intro": "Residents of {{city}} are protected by Florida's comprehensive title loan regulations enforced by the Florida Office of Financial Regulation (OFR).",
+        "keyPoints": [
+          "30% APR cap on first $2,000",
+          "Licensed by FL OFR",
+          "Written agreement required",
+          "Notice before repossession",
+          "10 days notice before sale",
+          "Surplus returned within 30 days",
+          "Right to prepay without penalty"
+        ],
+        "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the Florida Office of Financial Regulation at (850) 487-9687 or visit www.flofr.gov for the most accurate and up-to-date information before making any financial decisions."
+      }
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "mode": "state",
+  "serviceArea": {
+    "name": "California & Florida",
+    "type": "state",
+    "states": ["CA", "FL"]
+  },
+  "totalLocations": 10,
+  "generatedAt": "2025-12-03T00:00:00Z",
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "city": "Los Angeles",
+      "state": "California",
+      "stateCode": "CA",
+      "slug": "los-angeles-ca",
+      "county": "Los Angeles County",
+      "areaCode": "213, 323, 310, 818",
+      "population": 3900000,
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "landmarks": [
+        "Griffith Observatory",
+        "Hollywood Sign",
+        "Santa Monica Pier",
+        "Getty Center",
+        "Staples Center (Crypto.com Arena)"
+      ],
+      "majorHighways": [
+        "I-405 (San Diego Freeway)",
+        "I-10 (Santa Monica Freeway)",
+        "US-101 (Hollywood Freeway)",
+        "I-710 (Long Beach Freeway)",
+        "I-5 (Golden State Freeway)"
+      ],
+      "majorExits": [
+        "I-405 Exit 53 (Sunset Blvd - Hollywood)",
+        "I-10 Exit 8 (Downtown LA)",
+        "I-5 Exit 74 (Downtown LA)"
+      ],
+      "neighboringCities": [
+        "Pasadena",
+        "Long Beach",
+        "Glendale",
+        "Burbank",
+        "Santa Monica",
+        "West Hollywood",
+        "Beverly Hills",
+        "Inglewood"
+      ],
+      "localFacts": "Los Angeles is the second-largest city in the United States and serves as the entertainment capital of the world. The city is home to the Hollywood entertainment industry, making it a global center for film production and television. With its diverse neighborhoods ranging from downtown's urban core to the beaches of Santa Monica, Los Angeles attracts millions of visitors annually. The city experiences mild winters and warm summers, with the Pacific Ocean providing temperate coastal breezes. Major employment centers include entertainment studios, aerospace manufacturing, import-export trade through the port, and technology companies."
+    },
+    {
+      "id": "san-diego-ca",
+      "city": "San Diego",
+      "state": "California",
+      "stateCode": "CA",
+      "slug": "san-diego-ca",
+      "county": "San Diego County",
+      "areaCode": "619, 858",
+      "population": 1423000,
+      "latitude": 32.7157,
+      "longitude": -117.1611,
+      "landmarks": [
+        "San Diego Zoo",
+        "Balboa Park",
+        "Torrey Pines State Reserve",
+        "USS Midway Museum",
+        "Sunset Cliffs Natural Park"
+      ],
+      "majorHighways": [
+        "I-5 (Santa Fe Freeway)",
+        "I-8 (Kumeyaay Highway)",
+        "I-805 (South Bay Freeway)",
+        "CA-163 (Cabrillo Freeway)",
+        "US-101 (Pacific Coast Highway)"
+      ],
+      "majorExits": [
+        "I-5 Exit 17 (Downtown San Diego)",
+        "I-5 Exit 27 (Balboa Park)",
+        "I-8 Exit 9 (Mission Valley)"
+      ],
+      "neighboringCities": [
+        "La Jolla",
+        "Pacific Beach",
+        "Ocean Beach",
+        "Coronado",
+        "National City",
+        "Chula Vista",
+        "El Cajon",
+        "Santee"
+      ],
+      "localFacts": "San Diego is known for its perfect weather, beautiful beaches, and laid-back lifestyle. The city is home to a major U.S. Navy presence, with multiple military installations including Naval Base San Diego, one of the largest naval bases in the world. The San Diego Zoo is world-renowned and attracts visitors from around the globe. The city has a strong tourism industry supported by its beaches, attractions, and year-round mild climate. Downtown San Diego features the historic Gaslamp Quarter with restaurants, shops, and entertainment venues."
+    },
+    {
+      "id": "san-jose-ca",
+      "city": "San Jose",
+      "state": "California",
+      "stateCode": "CA",
+      "slug": "san-jose-ca",
+      "county": "Santa Clara County",
+      "areaCode": "408, 669",
+      "population": 1021000,
+      "latitude": 37.3382,
+      "longitude": -121.8863,
+      "landmarks": [
+        "Tech Museum of Innovation",
+        "San Jose Museum of Art",
+        "Happy Hollow Park & Zoo",
+        "Winchester Mystery House",
+        "Christmas in the Park (seasonal)"
+      ],
+      "majorHighways": [
+        "I-280 (Junipero Serra Freeway)",
+        "US-101 (Bayshore Freeway)",
+        "I-880 (Nimitz Freeway)",
+        "CA-87 (Guadalupe Parkway)",
+        "CA-85 (Santa Cruz Freeway)"
+      ],
+      "majorExits": [
+        "US-101 Exit 47 (Downtown San Jose)",
+        "I-280 Exit 33 (Downtown)",
+        "CA-87 Exit 10 (Tech Park)"
+      ],
+      "neighboringCities": [
+        "Sunnyvale",
+        "Mountain View",
+        "Cupertino",
+        "Los Altos",
+        "Milpitas",
+        "Santa Clara",
+        "Saratoga",
+        "Campbell"
+      ],
+      "localFacts": "San Jose is the largest city in Northern California and the cultural, political, and economic center of Silicon Valley. The city is home to major technology companies and venture capital firms, making it a global hub for innovation and entrepreneurship. San Jose has experienced significant growth and development, with downtown revitalization projects transforming the urban core. The city hosts the headquarters of numerous technology firms and serves as a hub for software development, semiconductor manufacturing, and digital communications."
+    },
+    {
+      "id": "san-francisco-ca",
+      "city": "San Francisco",
+      "state": "California",
+      "stateCode": "CA",
+      "slug": "san-francisco-ca",
+      "county": "San Francisco County",
+      "areaCode": "415, 628",
+      "population": 873000,
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "landmarks": [
+        "Golden Gate Bridge",
+        "Cable Cars",
+        "Alcatraz Island",
+        "Painted Ladies (Victorian Houses)",
+        "Transamerica Pyramid"
+      ],
+      "majorHighways": [
+        "US-101 (Bayshore Freeway)",
+        "I-80 (Eastshore Freeway)",
+        "CA-1 (Pacific Coast Highway)",
+        "CA-35 (Skyline Boulevard)",
+        "I-280 (Junipero Serra Freeway)"
+      ],
+      "majorExits": [
+        "US-101 Exit 428 (Golden Gate Bridge)",
+        "I-80 Exit 2 (Ferry Building)",
+        "US-101 Exit 433 (South Bay)"
+      ],
+      "neighboringCities": [
+        "Oakland",
+        "Berkeley",
+        "Daly City",
+        "South San Francisco",
+        "San Mateo",
+        "Hayward",
+        "Vallejo",
+        "Marin County"
+      ],
+      "localFacts": "San Francisco is one of the most iconic cities in the United States, known for its distinctive Golden Gate Bridge, steep hills, and Victorian architecture. The city is a major financial and cultural center, home to the Federal Reserve Bank of San Francisco and numerous Fortune 500 companies. San Francisco Bay Area is a global center for technology, finance, and innovation. The city has a rich cultural heritage with diverse neighborhoods, excellent restaurants, world-class museums, and vibrant arts scene. The port of San Francisco is one of the busiest on the West Coast."
+    },
+    {
+      "id": "fresno-ca",
+      "city": "Fresno",
+      "state": "California",
+      "stateCode": "CA",
+      "slug": "fresno-ca",
+      "county": "Fresno County",
+      "areaCode": "559",
+      "population": 535000,
+      "latitude": 36.7469,
+      "longitude": -119.7726,
+      "landmarks": [
+        "Forestiere Underground Gardens",
+        "Fresno Metropolitan Museum",
+        "Roeding Park",
+        "Tower Theatre",
+        "Sequoia National Park (nearby)"
+      ],
+      "majorHighways": [
+        "I-99 (State Route 99)",
+        "CA-41 (Yosemite Freeway)",
+        "CA-180 (Kings Canyon Highway)",
+        "CA-168 (High Sierra Access Road)",
+        "US-395 (Inyo Kern Freeway)"
+      ],
+      "majorExits": [
+        "CA-99 Exit 155 (Downtown Fresno)",
+        "CA-41 Exit 87 (Highway 99)",
+        "CA-180 Exit 16 (Highway 41)"
+      ],
+      "neighboringCities": [
+        "Clovis",
+        "Sanger",
+        "Reedley",
+        "Fowler",
+        "Kerman",
+        "Selma",
+        "Visalia",
+        "Tulare"
+      ],
+      "localFacts": "Fresno is located in the heart of California's Central Valley, one of the most productive agricultural regions in the world. The city serves as a major hub for farming, agribusiness, and food processing. Fresno is known as the 'Raisin Capital of the World' due to the significant production of raisins in the surrounding area. The city has grown into a significant commercial and cultural center for the region, with improving downtown revitalization efforts. Nearby attractions include Yosemite National Park, Sequoia National Park, and Kings Canyon National Park."
+    },
+    {
+      "id": "miami-fl",
+      "city": "Miami",
+      "state": "Florida",
+      "stateCode": "FL",
+      "slug": "miami-fl",
+      "county": "Miami-Dade County",
+      "areaCode": "305, 786, 954",
+      "population": 442000,
+      "latitude": 25.7617,
+      "longitude": -80.1918,
+      "landmarks": [
+        "Art Deco Historic District",
+        "Wynwood Walls (Murals)",
+        "Vizcaya Museum & Gardens",
+        "Pérez Art Museum Miami",
+        "South Pointe Park"
+      ],
+      "majorHighways": [
+        "I-95 (Atlantic Coast Freeway)",
+        "Florida's Turnpike",
+        "US-441 (Dixie Highway)",
+        "I-395 (Dolphin Express)",
+        "Biscayne Boulevard (US-1)"
+      ],
+      "majorExits": [
+        "I-95 Exit 12 (Downtown Miami)",
+        "I-95 Exit 15 (Wynwood)",
+        "I-395 Exit 2A (Wynwood Walls)"
+      ],
+      "neighboringCities": [
+        "Miami Beach",
+        "Coral Gables",
+        "Hialeah",
+        "Doral",
+        "Aventura",
+        "Homestead",
+        "Miami Springs",
+        "North Miami"
+      ],
+      "localFacts": "Miami is a vibrant tropical city and a major international hub for business, finance, culture, and tourism. The city is known for its beautiful beaches, Art Deco architecture, diverse Latin American and Caribbean culture, and nightlife. Miami serves as a gateway to South America and the Caribbean, making it a major center for international trade and commerce. The Port of Miami is one of the busiest ports in the world. Miami's real estate market is highly dynamic with continuous development and investment. The city attracts millions of tourists annually with its warm weather, beautiful waterfront, shopping, restaurants, and entertainment."
+    },
+    {
+      "id": "orlando-fl",
+      "city": "Orlando",
+      "state": "Florida",
+      "stateCode": "FL",
+      "slug": "orlando-fl",
+      "county": "Orange County",
+      "areaCode": "407, 689",
+      "population": 309000,
+      "latitude": 28.5383,
+      "longitude": -81.3792,
+      "landmarks": [
+        "Walt Disney World Resort",
+        "Universal Orlando Resort",
+        "SeaWorld Orlando",
+        "Kennedy Space Center (nearby)",
+        "Icon Park (The Wheel, Museum)"
+      ],
+      "majorHighways": [
+        "I-4 (Dwight D. Eisenhower Freeway)",
+        "Florida's Turnpike",
+        "US-441 (Orange Blossom Trail)",
+        "SR-408 (East-West Expressway)",
+        "SR-417 (Central Florida Expressway)"
+      ],
+      "majorExits": [
+        "I-4 Exit 67 (Magic Kingdom/Disney)",
+        "I-4 Exit 75A (Universal Orlando)",
+        "I-4 Exit 62 (Downtown Orlando)"
+      ],
+      "neighboringCities": [
+        "Kissimmee",
+        "Winter Park",
+        "Ocoee",
+        "Winter Garden",
+        "Altamonte Springs",
+        "Daytona Beach",
+        "Sanford",
+        "Clermont"
+      ],
+      "localFacts": "Orlando is the theme park capital of the world, home to Walt Disney World, Universal Orlando, and SeaWorld. The city has experienced explosive growth due to tourism and has become a major destination for families and vacationers worldwide. Orlando's economy is driven primarily by tourism, hospitality, and entertainment industries. The city also has a growing technology sector and serves as headquarters for major companies. The area receives over 75 million visitors annually, making it one of the most visited destinations in the world. Downtown Orlando has undergone significant revitalization with new restaurants, shops, and entertainment venues."
+    },
+    {
+      "id": "tampa-fl",
+      "city": "Tampa",
+      "state": "Florida",
+      "stateCode": "FL",
+      "slug": "tampa-fl",
+      "county": "Hillsborough County",
+      "areaCode": "813, 689",
+      "population": 399000,
+      "latitude": 27.9506,
+      "longitude": -82.4572,
+      "landmarks": [
+        "Busch Gardens Tampa Bay",
+        "Florida Aquarium",
+        "Ybor City Historic District",
+        "Hyde Park (Shopping/Dining)",
+        "Lowry Park Zoo"
+      ],
+      "majorHighways": [
+        "I-275 (Lee Roy Selmon Expressway)",
+        "I-4 (Dwight D. Eisenhower Freeway)",
+        "I-75 (Sunshine State Freeway)",
+        "Florida's Turnpike",
+        "US-41 (Tampa Bay Bypass)"
+      ],
+      "majorExits": [
+        "I-275 Exit 41 (Downtown Tampa)",
+        "I-75 Exit 254 (Busch Gardens)",
+        "I-4 Exit 2 (Westshore)"
+      ],
+      "neighboringCities": [
+        "St. Petersburg",
+        "Clearwater",
+        "Pinellas Park",
+        "Largo",
+        "Brandon",
+        "Plant City",
+        "Lakeland",
+        "Pasco County"
+      ],
+      "localFacts": "Tampa is a major port city on the Gulf Coast of Florida and has emerged as a thriving metropolitan area with a diversified economy. The city has a rich history with the Cuban influence in the nearby Ybor City neighborhood being a testament to its multicultural heritage. Tampa's economy includes shipping, tourism, healthcare, and technology sectors. The Port of Tampa is one of the largest ports in the United States by tonnage. The city has invested heavily in waterfront development and downtown revitalization. The Tampa Bay sports teams attract fans from across the region."
+    },
+    {
+      "id": "jacksonville-fl",
+      "city": "Jacksonville",
+      "state": "Florida",
+      "stateCode": "FL",
+      "slug": "jacksonville-fl",
+      "county": "Duval County",
+      "areaCode": "904",
+      "population": 949000,
+      "latitude": 30.3322,
+      "longitude": -81.6557,
+      "landmarks": [
+        "St. Johns River",
+        "Riverside/Five Points Historic District",
+        "MOSH (Museum of Science & History)",
+        "Cummer Museum of Art & Gardens",
+        "Downtown Jacksonville Skyline"
+      ],
+      "majorHighways": [
+        "I-95 (Atlantic Coast Freeway)",
+        "I-10 (Trenton to Jacksonville Freeway)",
+        "US-1 (Atlantic Highway)",
+        "US-17 (North-South Highway)",
+        "SR-13 (San Marco Avenue)"
+      ],
+      "majorExits": [
+        "I-95 Exit 353 (Downtown Jacksonville)",
+        "I-10 Exit 356A (Downtown)",
+        "I-95 Exit 347 (Southside)"
+      ],
+      "neighboringCities": [
+        "Atlantic Beach",
+        "Neptune Beach",
+        "Ponte Vedra Beach",
+        "Fernandina Beach",
+        "St. Augustine",
+        "Orange Park",
+        "Green Cove Springs",
+        "Palatka"
+      ],
+      "localFacts": "Jacksonville is Florida's largest city by area and the most populous city in the contiguous United States. The city is a major port and center for naval operations, with significant military presence including Naval Station Mayport and Naval Air Station Jacksonville. Jacksonville has a diverse economy including shipping, finance, healthcare, and tourism. The city is home to multiple corporate headquarters and major employers. The Riverwalk along the St. Johns River provides recreational and dining opportunities. Jacksonville has easy access to beautiful beaches and is a gateway to historic St. Augustine."
+    },
+    {
+      "id": "fort-lauderdale-fl",
+      "city": "Fort Lauderdale",
+      "state": "Florida",
+      "stateCode": "FL",
+      "slug": "fort-lauderdale-fl",
+      "county": "Broward County",
+      "areaCode": "954, 786",
+      "population": 182000,
+      "latitude": 26.1224,
+      "longitude": -80.1373,
+      "landmarks": [
+        "Las Olas Boulevard (Shopping/Dining)",
+        "Beach at Fort Lauderdale",
+        "Riverwalk",
+        "Museum of Discovery & Science",
+        "Bahia Mar Marina (Yachts)"
+      ],
+      "majorHighways": [
+        "I-95 (Atlantic Coast Freeway)",
+        "I-595 (Cypress Creek Freeway)",
+        "Florida's Turnpike",
+        "US-1 (Federal Highway)",
+        "A1A (Atlantic Highway)"
+      ],
+      "majorExits": [
+        "I-95 Exit 28 (Downtown Fort Lauderdale)",
+        "I-595 Exit 7 (Las Olas Blvd)",
+        "I-95 Exit 31 (Beach)"
+      ],
+      "neighboringCities": [
+        "Miami",
+        "Pompano Beach",
+        "Deerfield Beach",
+        "Plantation",
+        "Davie",
+        "Sunrise",
+        "Hollywood",
+        "Coral Springs"
+      ],
+      "localFacts": "Fort Lauderdale is an upscale coastal city known for its beautiful beaches, luxury yachts, and elegant shopping and dining on Las Olas Boulevard. The city is a major cruise ship departure port with Port Everglades serving major cruise lines. Fort Lauderdale has a strong tourism industry driven by its beaches, warm weather, and proximity to other South Florida attractions. The city is known for spring break tourism and attracts wealthy retirees and international visitors. Real estate and hospitality are major economic drivers. The beach area is lined with resorts, restaurants, and entertainment venues catering to tourists and visitors."
+    }
+  ]
+}
